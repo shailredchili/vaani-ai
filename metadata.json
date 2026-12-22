@@ -1,0 +1,7 @@
+{
+  "name": "Vaani AI - Speech & Voice Studio",
+  "description": "AI-powered Text-to-Speech, Voice Synthesis, Multi-Speaker Dialogue, and Script Studio supporting Hindi, English, and global languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
